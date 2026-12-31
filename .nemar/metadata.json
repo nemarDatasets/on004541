@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimodal EEG-fNIRS data from patients undergoing general anesthesia",
-  "description": "This dataset contains simultaneous multimodal EEG and functional near-infrared spectroscopy (fNIRS) recordings from patients undergoing general anesthesia. It is organized in BIDS format and supports research on brain activity and hemodynamics during anesthetic administration and changes in consciousness.",
+  "description": "This dataset contains simultaneous multimodal EEG and functional near-infrared spectroscopy (fNIRS) recordings from patients undergoing general anesthesia. It supports research on brain activity and hemodynamic changes across anesthetic states, and is organized according to the BIDS standard.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,10 +21,12 @@
       "term": "general anesthesia"
     },
     {
-      "term": "multimodal recording"
+      "term": "Anesthesia, General",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000768"
     },
     {
-      "term": "consciousness"
+      "term": "multimodal neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -73,8 +75,7 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "8fba97688d4ebaff426eb87c2088b79e1086122980a8630536074554687a5969"
+  "source_hash": "fcd8cf0789d2b617e8196ffac71ade1985bd99645f1d98127de153c42ebb3a69"
 }
